@@ -1,1 +1,5 @@
 [2m2025-09-03T17:28:54.905592Z[0m [31mERROR[0m [2mzebar::sys_tray[0m[2m:[0m Error handling menu event: No widget pack found for 'glzr-io.starter'.
+[2m2025-09-16T02:45:26.529109Z[0m [31mERROR[0m [2mzebar::sys_tray[0m[2m:[0m Error handling menu event: No widget pack found for 'mushfikurr.overline-zebar'.
+[2m2025-09-16T02:45:40.982818Z[0m [31mERROR[0m [2mzebar::widget_factory[0m[2m:[0m Failed to start widget on startup: No widget pack found for 'mushfikurr.overline-zebar'.
+[2m2025-09-16T02:47:36.920491Z[0m [31mERROR[0m [2mzebar::widget_factory[0m[2m:[0m Failed to start widget on startup: No widget pack found for 'mushfikurr.overline-zebar'.
+[2m2025-09-16T02:56:07.931110Z[0m [31mERROR[0m [2mzebar::widget_factory[0m[2m:[0m Failed to start widget on startup: No widget pack found for 'mushfikurr.overline-zebar'.

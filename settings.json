@@ -5,6 +5,11 @@
       "pack": "mushfikurr.overline-zebar",
       "widget": "overline",
       "preset": "default"
+    },
+    {
+      "pack": "overline-zebar",
+      "widget": "config-widget",
+      "preset": "default"
     }
   ]
 }
